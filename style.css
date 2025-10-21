@@ -1,0 +1,241 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    height: 100%;
+}
+
+body {
+    font-family: "Poppins", "Open Sans", sans-serif;
+    background: #fffdf9;
+    color: #2b2b2b;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem 1rem;
+}
+
+header {
+    background: linear-gradient(90deg, #ffb96c 0%, #ffd6a5 100%);
+    padding: 1rem 2rem;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+}
+
+header h2 a, #foodpage header h2 a {
+    all: unset;
+    cursor: pointer;
+}
+
+
+header h1, header h2, #foodpage h2, #foodpage h1 {
+    font-size: 2rem;
+    color: #333;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
+#span-div {
+    height: 6rem;
+    flex-shrink: 0;
+}
+
+.lists {
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 1rem;
+    background-color: #fffaf3;
+}
+
+.lists::-webkit-scrollbar {
+    height: 6px;
+}
+
+.lists::-webkit-scrollbar-thumb {
+    background: #f5a623;
+    border-radius: 3px;
+}
+
+.lists ul {
+    list-style: none;
+    display: inline-flex;
+    gap: 1.2rem;
+    padding-inline-start: 0;
+}
+
+.lists ul li {
+    flex: 0 0 auto;
+}
+
+.lists ul li a {
+    display: block;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    background: #fff;
+    padding: 0.6rem 1rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.lists ul li a:hover {
+    background: #ffdcb0;
+    color: #d86a1a;
+    transform: translateY(-2px);
+}
+
+main {
+    flex: 1;
+    max-width: 1000px;
+    margin: 8rem auto 2rem;
+    padding: 1rem;
+    text-align: center;
+}
+
+main h2 {
+    color: #d86a1a;
+    margin-bottom: 1rem;
+}
+
+main p {
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+.listicon {
+    height: 80px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+}
+
+button, .btn {
+    background-color: #f5a623;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.7rem 1.4rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+button:hover, .btn:hover {
+    background-color: #d86a1a;
+}
+
+footer {
+    background: #fff1d6;
+    text-align: center;
+    padding: 0.5rem 0;
+    color: #555;
+    font-size: 0.9rem;
+    border-top: 1px solid #f1d7a1;
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    margin-top: auto;
+    transform: translateX(-50%) translateY(1.5rem);
+    box-sizing: border-box;
+}
+
+
+/* Food Page */
+#foodpage {
+    overflow-x: hidden;
+    max-width: 700px;
+    margin: auto;
+    background: #fffdf9;
+    color: #2b2b2b;
+    padding: 1.5rem 1rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex: 1;
+    margin-top: 6rem;
+}
+
+#foodicon {
+    width: 90%;
+    max-width: 550px;
+    border-radius: 10px;
+    margin: 1.2rem 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#foodpage ul, #foodpage ol {
+    margin: 0.6rem auto 1rem;
+    max-width: 550px;
+    padding-left: 1.5rem;
+    text-align: left;
+}
+
+#foodpage ul li, #foodpage ol li {
+    margin-bottom: 0.4rem;
+    color: #444;
+    line-height: 1.5;
+}
+
+#foodpage a {
+    color: #d86a1a;
+    font-weight: 500;
+}
+
+#foodpage a:hover {
+    color: #b4530b;
+}
+
+#foodpage p {
+    color: #555;
+    margin-top: 0.5rem;
+    max-width: 520px;
+    text-align: center;
+}
+
+#foodpage footer {
+    left: 0%;
+    transform: translateY(1.5rem);
+}
+
+@media (max-width: 768px) {
+    header h1, header h2, #foodpage h1, #foodpage h2 {
+        font-size: 1.8rem;
+    }
+
+    .listicon {
+        height: 70px;
+    }
+
+    main {
+        padding: 1rem;
+        margin-top: 7rem;
+    }
+
+    #foodpage {
+        padding: 1.2rem;
+        margin-top: 4.5rem;
+    }
+
+    #foodicon {
+        width: 94%;
+    }
+
+    #foodpage h1 {
+        font-size: 1.6rem;
+    }
+}
